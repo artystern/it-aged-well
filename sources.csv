@@ -1,0 +1,66 @@
+person,prediction_year,published,predictions,url,x_post,status,feed
+Tomasz Tunguz,2025,2024-12-20,10,https://tomtunguz.com/2025_predictions/,,opened,https://tomtunguz.com/index.xml
+Tomasz Tunguz,2026,2025-12-22,12,https://tomtunguz.com/2026-predictions/,https://x.com/ttunguz/status/2003249842127057262,opened,https://tomtunguz.com/index.xml
+Nathan Benaich,2025,2024-10-10,10,https://www.stateof.ai/2024,,opened (wording at https://www.stateof.ai/predictions),https://press.airstreet.com/feed
+Nathan Benaich,2026,2025-10-09,10,https://www.stateof.ai/2025,,opened (wording at https://www.stateof.ai/predictions),https://press.airstreet.com/feed
+Fred Wilson,2025,2025-01-01,13,https://avc.xyz/what-will-happen-in-2025-1,,opened,https://api.paragraph.com/blogs/rss/@avc.xyz
+Fred Wilson,2026,2026-01-01,10,https://avc.xyz/what-will-happen-in-2026,,opened,https://api.paragraph.com/blogs/rss/@avc.xyz
+Rob Toews,2025,2024-12-23,10,https://radical.vc/articles/10-ai-predictions-for-2025/,,opened (excerpts of the Forbes column),https://radical.vc/feed/
+Rob Toews,2026,2025-12-22,10,https://www.forbes.com/sites/robtoews/2025/12/22/10-ai-predictions-for-2026/,https://x.com/_RobToews/status/2003945222494138389,All 10 headlines at https://radical.vc/articles/how-accurate-were-our-2026-ai-predictions/ (first two match his X post word for word),https://radical.vc/feed/
+Rex Woodbury,2025,2025-01-08,13,https://www.digitalnative.tech/p/25-predictions-for-2025,,opened,https://www.digitalnative.tech/feed
+Rex Woodbury,2025,2025-01-15,13,https://www.digitalnative.tech/p/25-predictions-for-2025-part-ii,,opened (author uses number 13 twice so the two parts hold 26),https://www.digitalnative.tech/feed
+Rex Woodbury,2026,2025-12-11,13,https://www.digitalnative.tech/p/26-predictions-for-2026,,opened,https://www.digitalnative.tech/feed
+Rex Woodbury,2026,2025-12-22,13,https://www.digitalnative.tech/p/26-predictions-for-2026-part-ii,,opened,https://www.digitalnative.tech/feed
+Alex Thorn and Galaxy Research,2025,2024-12-31,23,https://www.galaxy.com/insights/research/crypto-predictions-2025,,opened,
+Alex Thorn and Galaxy Research,2026,2025-12-18,26,https://www.galaxy.com/insights/research/predictions-2026-crypto-bitcoin-defi,,opened,
+Ashu Garg,2025,2024-12-28,10,https://foundationcapital.com/ideas/ten-predictions-for-tech-and-ai-in-2025,,opened,
+Ashu Garg,2026,2025-12-30,8,https://foundationcapital.com/ideas/where-ai-is-headed-in-2026,,opened,
+Casey Newton,2024,2023-12-14,12,https://www.platformer.news/14-predictions-about-2024/,,opened,
+Casey Newton,2025,2024-12-19,15,https://www.platformer.news/2025-tech-predictions-ai-google-threads-bluesky/,,opened,
+Casey Newton,2026,2025-12-18,11,https://www.platformer.news/2026-tech-predictions-ai-bubble-openai-meta-google/,,opened,
+Chamath Palihapitiya,2024,2024-01-06,8,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/e160-2024-predictions-markets-tech-politics-and-more,,opened (unofficial podcast transcript),
+Chamath Palihapitiya,2025,2025-01-04,9,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker,,opened (unofficial podcast transcript),
+Chamath Palihapitiya,2026,2026-01-10,11,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/all-ins-2026-predictions,,opened (unofficial podcast transcript),
+Dave Kellogg,2024,2024-01-02,10,https://www.kellblog.com/kellblog-predictions-for-2024/,,opened,
+Dave Kellogg,2025,2025-01-29,10,https://www.kellblog.com/kellblog-predictions-for-2025/,,opened,
+Dave Kellogg,2026,2026-01-22,10,https://www.kellblog.com/kellblog-predictions-for-2026/,,opened,
+David Friedberg,2024,2024-01-06,11,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/e160-2024-predictions-markets-tech-politics-and-more,,opened (unofficial podcast transcript),
+David Friedberg,2025,2025-01-04,11,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker,,opened (unofficial podcast transcript),
+David Friedberg,2026,2026-01-10,12,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/all-ins-2026-predictions,,opened (unofficial podcast transcript),
+David Sacks,2024,2024-01-06,9,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/e160-2024-predictions-markets-tech-politics-and-more,,opened (unofficial podcast transcript),
+David Sacks,2026,2026-01-10,11,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/all-ins-2026-predictions,,opened (unofficial podcast transcript),
+Fred Wilson,2024,2024-01-01,6,https://avc.xyz/what-will-happen-in-2024,,opened,
+Gary Marcus,2025,2025-01-01,24,https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus,,opened,
+Gary Marcus,2026,2025-12-20,7,https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026,,opened,
+Gene Munster,2024,2023-12-27,12,https://genemunster.com/deepwaters-2024-predictions/,,opened,
+Gene Munster,2025,2024-12-16,10,https://genemunster.com/deepwaters-2025-predictions/,,opened,
+Gene Munster,2026,2025-12-11,11,https://genemunster.com/deepwaters-2026-predictions/,,opened,
+Jason Calacanis,2024,2024-01-06,12,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/e160-2024-predictions-markets-tech-politics-and-more,,opened (unofficial podcast transcript),
+Jason Calacanis,2025,2025-01-04,7,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker,,opened (unofficial podcast transcript),
+Jason Calacanis,2026,2026-01-10,10,https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/all-ins-2026-predictions,,opened (unofficial podcast transcript),
+John Battelle,2024,2023-12-27,9,https://battellemedia.com/archives/2023/12/predictions-2024-its-all-about-the-data,,opened,
+John Battelle,2025,2024-12-30,12,https://battellemedia.com/archives/2024/12/predictions-2025-tech-takes-the-power-position,,opened,
+John Battelle,2026,2026-01-14,9,https://battellemedia.com/archives/2026/01/predictions-2026-the-full-list,,opened,
+Matt Hougan,2024,2023-12-12,11,https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2024,,opened,
+Matt Hougan,2025,2024-12-10,11,https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2025,,opened,
+Matt Hougan,2026,2025-12-15,11,https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2026,,opened,
+Nathan Benaich,2024,2023-10-12,10,https://www.stateof.ai/2023,,opened,
+Rex Woodbury,2024,2023-12-20,24,https://www.digitalnative.tech/p/24-predictions-for-2024,,opened,
+Scott Galloway,2024,2024-01-05,14,https://www.profgmedia.com/p/2024-predictions,,opened,
+Scott Galloway,2025,2025-01-03,13,https://www.profgmedia.com/p/2025-predictions,,opened,
+Scott Galloway,2026,2025-12-19,12,https://www.profgmedia.com/p/2026-predictions,,opened,
+Tomasz Tunguz,2024,2024-01-01,9,https://tomtunguz.com/2024-predictions/,,opened,
+Vivek Ramaswami and Sabrina Albert,2025,2024-12-23,5,https://www.madrona.com/five-predictions-for-ai-in-2025/,,opened,
+Vivek Ramaswami and Sabrina Albert,2026,2026-01-02,10,https://aspiringforintelligence.substack.com/p/10-predictions-for-2026,,opened,
+Bob Doll,2024,2024-01-02,10,https://401kspecialistmag.com/bob-dolls-10-predictions-for-2024-goldilocks-remains-a-fairytale/,,opened,
+Bob Doll,2025,2024-12-31,10,https://401kspecialistmag.com/doll-rings-in-new-year-with-2025-predictions/,,opened,
+Bob Doll,2026,2025-12-31,10,https://401kspecialistmag.com/bob-dolls-10-predictions-for-2026-high-risk-bull-market/,,opened,
+Torsten Slok,2026,2025-12-17,3,https://www.apollo.com/content/dam/apolloaem/documents/insights/outlook/apollo-2026-outlook-white-paper.pdf,,opened,
+Ruchir Sharma,2026,2026-01-09,5,https://singjupost.com/dekoder-w-ruchir-sharma-on-top-10-global-trends-of-2026-transcript/,,opened,
+Ajeya Cotra,2026,2026-01-14,12,https://www.planned-obsolescence.org/p/ai-predictions-for-2026,,opened,
+Stanford HAI faculty,2024,2023-12-08,5,https://hai.stanford.edu/news/what-expect-ai-2024,,opened,
+Stanford HAI faculty,2025,2024-12-23,8,https://hai.stanford.edu/news/predictions-for-ai-in-2025-collaborative-agents-ai-skepticism-and-new-risks,,opened,
+Stanford HAI faculty,2026,2025-12-15,8,https://hai.stanford.edu/news/stanford-ai-experts-predict-what-will-happen-in-2026,,opened,
+Rodney Brooks,2026,2026-01-01,5,https://rodneybrooks.com/predictions-scorecard-2026-january-01/,,opened,
+Polymarket,2025,2025-01-01,7,https://polymarket.com/,,opened,
+Polymarket,2026,2026-01-01,8,https://polymarket.com/,,opened,

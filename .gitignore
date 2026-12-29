@@ -1,0 +1,8 @@
+photos/
+share/
+sketches/02-tabs.html
+web/public/
+web/node_modules/
+.vercel/
+.env*
+.DS_Store

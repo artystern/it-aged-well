@@ -1,0 +1,91 @@
+question_number,question,year,side,person,prediction_id
+1,Will AI fakes hurt the 2024 US election?,2024,Yes,Gene Munster,GM-2024-12
+1,Will AI fakes hurt the 2024 US election?,2024,No,Casey Newton,CN-2024-06
+2,Will Apple's Vision Pro be a success in 2024?,2024,Yes,Casey Newton,CN-2024-08
+2,Will Apple's Vision Pro be a success in 2024?,2024,In between,Gene Munster,GM-2024-04
+2,Will Apple's Vision Pro be a success in 2024?,2024,No,Rex Woodbury,RW-2024-10
+2,Will Apple's Vision Pro be a success in 2024?,2024,No,John Battelle,JB-2024-05
+3,Will TikTok keep running in the US through 2025?,2025,Yes,John Battelle,JB-2025-01
+3,Will TikTok keep running in the US through 2025?,2025,Yes,Rex Woodbury,RW-2025-02
+3,Will TikTok keep running in the US through 2025?,2025,Yes,Gene Munster,GM-2025-02
+3,Will TikTok keep running in the US through 2025?,2025,No,Casey Newton,CN-2025-01
+4,Will Trump and Musk fall out in 2025?,2025,Yes,Rob Toews,RT-2025-03
+4,Will Trump and Musk fall out in 2025?,2025,In between,Casey Newton,CN-2025-15
+4,Will Trump and Musk fall out in 2025?,2025,No,John Battelle,JB-2025-09
+5,Will AI agents take off in 2025?,2025,Yes,Rob Toews,RT-2025-04
+5,Will AI agents take off in 2025?,2025,Yes,Vivek Ramaswami and Sabrina Albert,VS-2025-04
+5,Will AI agents take off in 2025?,2025,No,Casey Newton,CN-2025-06
+5,Will AI agents take off in 2025?,2025,No,John Battelle,JB-2025-03
+5,Will AI agents take off in 2025?,2025,No,Gary Marcus,GA-2025-09
+6,Will 2025 be the year of the robot?,2025,Yes,David Friedberg,DF-2025-03
+6,Will 2025 be the year of the robot?,2025,Yes,Fred Wilson,FW-2025-05
+6,Will 2025 be the year of the robot?,2025,Yes,Rex Woodbury,RW-2025-11
+6,Will 2025 be the year of the robot?,2025,No,Gary Marcus,GA-2025-10
+6,Will 2025 be the year of the robot?,2025,No,Nathan Benaich,NB-2025-07
+7,"Will bitcoin reach $150,000 in 2025?",2025,Yes,Matt Hougan,MH-2025-01
+7,"Will bitcoin reach $150,000 in 2025?",2025,Yes,Alex Thorn and Galaxy Research,GR-2025-01
+7,"Will bitcoin reach $150,000 in 2025?",2025,Yes,Gene Munster,GM-2025-06
+7,"Will bitcoin reach $150,000 in 2025?",2025,No,John Battelle,JB-2025-12
+7,"Will bitcoin reach $150,000 in 2025?",2025,No,Polymarket,PM-2025-01
+8,Will Anthropic go public in 2026?,2026,Yes,John Battelle,JB-2026-02
+8,Will Anthropic go public in 2026?,2026,Yes,Rex Woodbury,RW-2026-03
+8,Will Anthropic go public in 2026?,2026,Yes,Rob Toews,RT-2026-01
+8,Will Anthropic go public in 2026?,2026,Yes,Tomasz Tunguz,TT-2026-02
+8,Will Anthropic go public in 2026?,2026,Yes,Vivek Ramaswami and Sabrina Albert,VS-2026-01
+8,Will Anthropic go public in 2026?,2026,In between,Ashu Garg,AG-2026-07
+8,Will Anthropic go public in 2026?,2026,In between,Jason Calacanis,JC-2026-10
+8,Will Anthropic go public in 2026?,2026,No,Gene Munster,GM-2026-04
+9,Will SpaceX go public in 2026?,2026,Yes,Fred Wilson,FW-2026-06
+9,Will SpaceX go public in 2026?,2026,Yes,Tomasz Tunguz,TT-2026-02
+9,Will SpaceX go public in 2026?,2026,In between,Jason Calacanis,JC-2026-10
+9,Will SpaceX go public in 2026?,2026,No,Chamath Palihapitiya,CP-2026-07
+10,Will Gemini overtake ChatGPT in 2026?,2026,Yes,Fred Wilson,FW-2026-01
+10,Will Gemini overtake ChatGPT in 2026?,2026,Yes,Ashu Garg,AG-2026-06
+10,Will Gemini overtake ChatGPT in 2026?,2026,No,Rex Woodbury,RW-2026-26
+11,Will the AI bubble burst in 2026?,2026,Yes,Scott Galloway,SG-2026-01
+11,Will the AI bubble burst in 2026?,2026,Yes,Scott Galloway,SG-2026-02
+11,Will the AI bubble burst in 2026?,2026,In between,Dave Kellogg,DK-2026-02
+11,Will the AI bubble burst in 2026?,2026,In between,Gary Marcus,GA-2026-05
+11,Will the AI bubble burst in 2026?,2026,No,Casey Newton,CN-2026-01
+11,Will the AI bubble burst in 2026?,2026,No,Gene Munster,GM-2026-01
+12,Will AI be a big issue in the 2026 midterms?,2026,Yes,Rob Toews,RT-2026-08
+12,Will AI be a big issue in the 2026 midterms?,2026,Yes,Gary Marcus,GA-2026-06
+12,Will AI be a big issue in the 2026 midterms?,2026,Yes,David Friedberg,DF-2026-03
+12,Will AI be a big issue in the 2026 midterms?,2026,In between,Nathan Benaich,NB-2026-09
+12,Will AI be a big issue in the 2026 midterms?,2026,No,Casey Newton,CN-2026-03
+13,Will AI hurt office jobs in 2026?,2026,Yes,Jason Calacanis,JC-2026-05
+13,Will AI hurt office jobs in 2026?,2026,In between,Dave Kellogg,DK-2026-04
+13,Will AI hurt office jobs in 2026?,2026,In between,Casey Newton,CN-2026-02
+13,Will AI hurt office jobs in 2026?,2026,No,David Sacks,DS-2026-08
+14,Will the US economy grow 5% or more in 2026?,2026,Yes,David Sacks,DS-2026-03
+14,Will the US economy grow 5% or more in 2026?,2026,Yes,Chamath Palihapitiya,CP-2026-02
+14,Will the US economy grow 5% or more in 2026?,2026,No,David Friedberg,DF-2026-02
+14,Will the US economy grow 5% or more in 2026?,2026,No,Jason Calacanis,JC-2026-01
+14,Will the US economy grow 5% or more in 2026?,2026,No,Bob Doll,BD-2026-01
+15,Will big tech buyouts boom in 2026?,2026,Yes,Jason Calacanis,JC-2026-06
+15,Will big tech buyouts boom in 2026?,2026,Yes,Rex Woodbury,RW-2026-22
+15,Will big tech buyouts boom in 2026?,2026,Yes,John Battelle,JB-2026-04
+15,Will big tech buyouts boom in 2026?,2026,No,Chamath Palihapitiya,CP-2026-06
+16,Will Waymo catch or pass Uber in San Francisco in 2025?,2025,Yes,Fred Wilson,FW-2025-02
+16,Will Waymo catch or pass Uber in San Francisco in 2025?,2025,Yes,Rex Woodbury,RW-2025-08
+17,Will Nvidia lose its grip on AI chips in 2025?,2025,Yes,Ashu Garg,AG-2025-04
+17,Will Nvidia lose its grip on AI chips in 2025?,2025,In between,Gene Munster,GM-2025-09
+17,Will Nvidia lose its grip on AI chips in 2025?,2025,No,Nathan Benaich,NB-2025-06
+18,Will stablecoins reach $400 billion in 2025?,2025,Yes,Matt Hougan,MH-2025-09
+18,Will stablecoins reach $400 billion in 2025?,2025,Yes,Alex Thorn and Galaxy Research,GR-2025-17
+18,Will stablecoins reach $400 billion in 2025?,2025,Yes,Chamath Palihapitiya,CP-2025-03
+18,Will stablecoins reach $400 billion in 2025?,2025,No,Tomasz Tunguz,TT-2025-11
+101,Will Nvidia have a new CEO by the end of 2027?,2027,Yes,Casey Newton,CN-2027-01
+101,Will Nvidia have a new CEO by the end of 2027?,2027,Yes,Scott Galloway,SG-2027-10
+101,Will Nvidia have a new CEO by the end of 2027?,2027,No,Gene Munster,GM-2027-01
+102,Will AI agents do much of our shopping in 2027?,2027,Yes,Tomasz Tunguz,TT-2027-11
+102,Will AI agents do much of our shopping in 2027?,2027,No,Scott Galloway,SG-2027-02
+103,Will AGI arrive by the end of 2027?,2027,Yes,Nathan Benaich,NB-2027-09
+103,Will AGI arrive by the end of 2027?,2027,In between,Casey Newton,CN-2027-02
+103,Will AGI arrive by the end of 2027?,2027,No,Gary Marcus,GA-2026-01
+104,Will US open AI models catch up with China’s in 2027?,2027,Yes,Tomasz Tunguz,TT-2027-05
+104,Will US open AI models catch up with China’s in 2027?,2027,Yes,Stanford HAI faculty,SH-2027-02
+105,Will new US data centers be blocked in 2027?,2027,Yes,Tomasz Tunguz,TT-2027-09
+105,Will new US data centers be blocked in 2027?,2027,Yes,Scott Galloway,SG-2027-03
+106,Will Congress act on AI in 2027?,2027,Yes,Stanford HAI faculty,SH-2027-04
+106,Will Congress act on AI in 2027?,2027,In between,Casey Newton,CN-2027-04
